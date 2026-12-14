@@ -1,25 +1,7 @@
-# Repository context
+# Public project index
 
-This repository holds the Magrathean UK GitHub profile and public project index. It contains Markdown, artwork and a contribution-graph workflow, with no application package or local build command.
+The profile is a reader's route to the projects. Start with `README.md`. Check each changed name, availability claim, icon and destination against the product's public release. Avoid publishing internal project names or a link that depends on a signed-in session.
 
-## Repository map
+Keep hand-edited assets separate from the generated contribution graph. The workflow is defined in `.github/workflows/profile-3d.yml`. If generated SVGs have advanced upstream, start from that revision and preserve them. Never trigger a generation run to check a copy change.
 
-- `README.md`: public company and product index.
-- `assets/icons/`: product artwork used by the grid.
-- `profile-3d-contrib/`: generated contribution-graph asset.
-- `.claude/launch.json`: a sibling website's launch target.
-- [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md): repository map and document review references.
-- `LICENSE` and `.github/SECURITY.md`: legal and security information.
-- [Account legal notice](https://github.com/magrathean-uk/.github/blob/main/LEGAL.md): names and trade marks.
-
-## Document checks
-
-`git diff --check` checks patch whitespace. Markdown previews, relative-link checks, image previews and signed-out public-link checks cover different aspects of the public profile. There is no dependency-install command, application build or application test suite in this repository.
-
-## URL migration context
-
-[NEXT-RELEASE-URLS.md](NEXT-RELEASE-URLS.md) describes the release URL migration: product sites use `https://magrathean.uk/solutions/<slug>/` and support addresses use `contact+<slug>@magrathean.uk`.
-
-## Development environment
-
-The machine's `~/dev/machine/env.zsh` provides routed storage variables. `$TMPDIR` identifies session scratch, `$CLEAN_DEV_BUILDS` identifies throwaway build output, and cache variables identify dependency caches. `.clean-development.json` records repository build and dependency directories.
+Run `git diff --check`, preview the edited section and inspect icons at their displayed size. Check relative paths with exact case and test changed public links signed out when appropriate. Report preview and link validation separately. Keep publishing decisions and owner-controlled wording outside routine maintenance.
