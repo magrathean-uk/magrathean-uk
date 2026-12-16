@@ -64,9 +64,7 @@
 
 - [**Auditex**](https://github.com/magrathean-uk/auditex) - Python CLI and MCP server for read-only Microsoft 365 and Google Workspace audit evidence
 - [**Scopex**](https://github.com/magrathean-uk/scopex) - verifiable authorisation grants for security testing
-- [**Boundpath**](https://github.com/magrathean-uk/boundpath) - agentic website with policy-bound actions, human approval and an evidence report
-- [**TrendCraft**](https://github.com/magrathean-uk/trendcraft) - multi-customer training portal with isolation enforced in PostgreSQL
-- [**asc-screens**](https://github.com/magrathean-uk/asc-screens) - App Store Connect screenshot sets from iPhone, iPad and Mac captures
+- [**Pentest Local**](https://github.com/magrathean-uk/pentesting) - local AI-assisted web application assessment on Apple silicon, for sites you are authorised to test
 - [**Clean Development**](https://github.com/magrathean-uk/clean-development) - routes development caches and build output to configured storage on macOS
 
 ## Games
