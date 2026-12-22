@@ -4,10 +4,11 @@
 
 <h1 align="center">Magrathean UK</h1>
 
-<p align="center">Apps and developer tools from Magrathean UK, listed with their public repositories.</p>
+<p align="center">Apps and developer tools from Magrathean UK, with a link to each one.</p>
 
 <p align="center">
   <a href="https://magrathean.uk">Website</a> ·
+  <a href="https://magrathean.uk/solutions/">Apps</a> ·
   <a href="https://magrathean.uk/privacy/">Privacy</a> ·
   <a href="mailto:contact@magrathean.uk">Contact</a>
 </p>
@@ -16,31 +17,37 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Codexex"><img src="https://raw.githubusercontent.com/magrathean-uk/Codexex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Codexex</b></a><br>
-      AI coding quota and reset times on Mac, iPhone and iPad
+      Codex quota and reset times on Mac, iPhone and iPad
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Nodex"><img src="https://raw.githubusercontent.com/magrathean-uk/Nodex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Nodex</b></a><br>
-      Agentless Linux server monitor over SSH
+      Linux server monitor over SSH, for iPhone and iPad
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Termex"><img src="https://raw.githubusercontent.com/magrathean-uk/Termex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Termex</b></a><br>
-      SSH client with tmux-backed sessions and SFTP
+      SSH client with tmux and SFTP, for iPhone and iPad
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Tescam"><img src="https://raw.githubusercontent.com/magrathean-uk/Tescam/main/.github/icon.png" width="64" height="64" alt=""><br><b>Tescam</b></a><br>
-      Review and export multi-camera dashcam footage
+      Play and export footage from built-in car cameras
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/trackex"><img src="https://raw.githubusercontent.com/magrathean-uk/trackex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Trackex</b></a><br>
-      Location and speed history on iPhone and Apple Watch
+      Self-hosted location history for iPhone and Apple Watch
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
+      <a href="https://magrathean.uk/solutions/tesatlas/app/"><img src="assets/icons/teslatlas.png" width="64" height="64" alt=""><br><b>Tesatlas</b></a><br>
+      Car drive and charge history from your own recorder
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/wgex"><img src="https://raw.githubusercontent.com/magrathean-uk/wgex/main/.github/icon.png" width="64" height="64" alt=""><br><b>WGEX</b></a><br>
-      Open-source VPN tunnel client, pre-alpha
+      Open-source WireGuard client, pre-alpha
     </td>
   </tr>
 </table>
@@ -49,13 +56,13 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/tesatlas-hub"><img src="https://raw.githubusercontent.com/magrathean-uk/tesatlas-hub/main/docs/assets/tesatlas-hub-icon.png" width="64" height="64" alt=""><br><b>Tesatlas Hub</b></a><br>
-      Local, read-only copy of a car's drive and charge history
+      Read-only copy of your car recorder's PostgreSQL history, built from source
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/foldnex"><img src="https://raw.githubusercontent.com/magrathean-uk/foldnex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Foldnex</b></a><br>
-      Browser extension that tidies tabs into named groups
+      Chrome extension that tidies tabs into named groups
     </td>
   </tr>
 </table>
@@ -63,19 +70,19 @@
 ## Tools and services
 
 - [**Auditex**](https://github.com/magrathean-uk/auditex) - Python CLI and MCP server for read-only Microsoft 365 and Google Workspace audit evidence
-- [**Scopex**](https://github.com/magrathean-uk/scopex) - verifiable authorisation grants for security testing
-- [**Pentest Local**](https://github.com/magrathean-uk/pentesting) - local AI-assisted web application assessment on Apple silicon, for sites you are authorised to test
+- [**Scopex**](https://github.com/magrathean-uk/scopex) - self-hosted command-line tool and server for signed grants that prove who authorised a security test, pre-release
+- [**Pentest Local**](https://github.com/magrathean-uk/pentesting) - experimental local AI-assisted web application assessment on Apple silicon, for sites you are authorised to test
 - [**Clean Development**](https://github.com/magrathean-uk/clean-development) - routes development caches and build output to configured storage on macOS
 
 ## Games
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/wishing-star"><img src="https://raw.githubusercontent.com/magrathean-uk/wishing-star/main/.github/icon.png" width="64" height="64" alt=""><br><b>Amelia and the Wishing Star</b></a><br>
-      Cosy top-down quest game for the browser
+      Cosy 3D quest game for the browser
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/qatar-pearl-astra6.3"><img src="https://raw.githubusercontent.com/magrathean-uk/qatar-pearl-astra6.3/main/.github/icon.png" width="64" height="64" alt=""><br><b>The Pearl, Qatar</b></a><br>
       Offline driving simulator for Apple silicon Macs
     </td>
@@ -85,6 +92,11 @@
 <details>
 <summary>Contribution graph</summary>
 
-![3D contribution graph](profile-3d-contrib/profile-season-animate.svg)
+<a href="https://github.com/magrathean-uk/magrathean-uk/blob/main/profile-3d-contrib/profile-season-animate.svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/magrathean-uk/magrathean-uk/main/profile-3d-contrib/profile-night-green.svg">
+    <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D graph of the account's GitHub contributions over the past year">
+  </picture>
+</a>
 
 </details>
