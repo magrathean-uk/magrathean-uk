@@ -25,9 +25,13 @@ impact, and whether exploitation is known to be active.
 
 ## Scope
 
-We recognise good-faith security research only against your own installation of Magrathean UK
-software. This repository has no software release support matrix, and this policy does not
-establish support periods for the products it links to.
+In scope: the workflow and its permissions, the generated graphs, and the links and images on the
+profile. Read the public files or test in your own fork; do not run or change anything in this
+repository. For Magrathean UK software, use the security policy of that project. Testing anyone
+else's system, account or data, or a third-party service, is not authorised by this policy.
+
+This repository has no software release support matrix, and this policy does not establish
+support periods for the products it links to.
 
 ## Handling
 
