@@ -26,12 +26,16 @@ git diff --check HEAD
 git fetch origin && git diff --check origin/main...HEAD
 ```
 
-Relative paths, with exact case, because GitHub is case-sensitive and a Mac disk usually is not. No output means that every path exists:
+Relative paths, with exact case, because GitHub is case-sensitive and a Mac disk usually is not. No output means that every path is in Git and on disk:
 
 ```sh
 for f in README.md AGENTS.md .github/*.md .github/ISSUE_TEMPLATE/*.md; do
   grep -oE '(\]\(|(src|href)=")[^":)#]+(#[^")]*)?[")]' "$f" | sed -E 's/^(\]\(|[a-z]+=")//; s/(#.*)?[")]$//' |
-    while read -r p; do git ls-files --error-unmatch "$(dirname "$f")/$p" > /dev/null; done
+    while read -r p; do
+      q="$(dirname "$f")/$p"
+      git ls-files --error-unmatch "$q" > /dev/null
+      [ -e "$q" ] || echo "not on disk: $q"
+    done
 done
 ```
 
