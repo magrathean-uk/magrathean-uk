@@ -2,8 +2,10 @@ Magrathean
 
 Copyright © 2026 MAGRATHEAN UK LTD ("Magrathean"). All rights reserved.
 
-1. Ownership. This repository's text, templates and assets (the "Software") belong to
-   Magrathean. It contains no separately licensed third-party components.
+1. Ownership. This repository's text, templates and artwork (the "Software") belong to
+   Magrathean. The graphs in profile-3d-contrib/ are not part of the Software: they are made
+   with github-profile-3d-contrib (MIT, (c) 2021 SATO, Yoshiyuki) and include two icons from
+   Octicons (MIT, (c) GitHub Inc.), which stay under their own licences.
 
 2. Reading the source. The Software is published so that it can be read. You may view it,
    and fork it on GitHub, to the extent GitHub's Terms of Service allow.
