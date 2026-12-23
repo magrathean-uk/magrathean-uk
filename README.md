@@ -15,7 +15,7 @@
 ## Apple apps
 
 <table>
-  <tr>
+  <tr valign="top">
     <td align="center" width="33%">
       <a href="https://github.com/magrathean-uk/Codexex"><img src="https://raw.githubusercontent.com/magrathean-uk/Codexex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Codexex</b></a><br>
       AI coding quota and reset times on Mac, iPhone and iPad
@@ -29,7 +29,7 @@
       SSH client with tmux-backed sessions and SFTP
     </td>
   </tr>
-  <tr>
+  <tr valign="top">
     <td align="center" width="33%">
       <a href="https://github.com/magrathean-uk/Tescam"><img src="https://raw.githubusercontent.com/magrathean-uk/Tescam/main/.github/icon.png" width="64" height="64" alt=""><br><b>Tescam</b></a><br>
       Review and export multi-camera dashcam footage
@@ -48,7 +48,7 @@
 ## Self-hosted and browser
 
 <table>
-  <tr>
+  <tr valign="top">
     <td align="center" width="33%">
       <a href="https://github.com/magrathean-uk/tesatlas-hub"><img src="https://raw.githubusercontent.com/magrathean-uk/tesatlas-hub/main/docs/assets/tesatlas-hub-icon.png" width="64" height="64" alt=""><br><b>Tesatlas Hub</b></a><br>
       Local, read-only copy of a car's drive and charge history
@@ -70,7 +70,7 @@
 ## Games
 
 <table>
-  <tr>
+  <tr valign="top">
     <td align="center" width="33%">
       <a href="https://github.com/magrathean-uk/wishing-star"><img src="https://raw.githubusercontent.com/magrathean-uk/wishing-star/main/.github/icon.png" width="64" height="64" alt=""><br><b>Amelia and the Wishing Star</b></a><br>
       Cosy top-down quest game for the browser
@@ -85,6 +85,9 @@
 <details>
 <summary>Contribution graph</summary>
 
-![3D contribution graph](profile-3d-contrib/profile-season-animate.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D contribution graph">
+</picture>
 
 </details>
