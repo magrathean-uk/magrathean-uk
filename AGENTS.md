@@ -46,7 +46,7 @@ grep -ohE 'https:/[/][^]"<>`|),* ]+' README.md AGENTS.md .github/*.md | sort -u 
   xargs -P 8 -I{} curl -sL -o /dev/null --max-time 20 -w '%{http_code} %{num_redirects} %{url_effective} {}\n' {}
 ```
 
-A second number above 0 is a redirect. Replace the link with its target, or explain it: a redirect to a sign-in page also ends in 200.
+A second number above 0 is a redirect. Replace the link with its target, or explain it: a redirect to a sign-in page also ends in 200. The App Store links redirect on purpose: an address with only the app's number opens the store of the reader's own country.
 
 Then look at the page as GitHub renders it on the pushed branch, in light and dark and at phone width, with the icons at the size they are shown. Report the link check and the preview separately, because a page can look right while one of its links is dead.
 
@@ -55,6 +55,7 @@ Then look at the page as GitHub renders it on the pushed branch, in light and da
 - **Only what is public.** Every name, availability claim, icon and link matches what a signed-out visitor finds. For availability the public release decides: the store page for an app, the releases page or package index for a tool. If a product's README or website says something else, follow the release and report the contradiction.
 - **Nothing internal.** No internal project name, private repository, unreleased product or link that needs a sign-in. The same goes for commit messages, because the history of a public repository keeps what was once pushed.
 - **One page standard.** The layout follows the account profile paragraph of [README-STANDARD.md](https://github.com/magrathean-uk/.github/blob/main/README-STANDARD.md), and the wording follows its Writing section. Every repository of the account uses that standard, so a different layout is agreed there first.
+- **Grids line up.** The cells of a three-column grid are `width="33%"`. A grid of two has `width="282"`, a third of the profile page on a desktop; on a phone the cells still shrink. Keep a description to about 40 characters, so that it takes at most five lines on a phone.
 - **Generated files stay generated.** Do not edit `profile-3d-contrib/` by hand or include it in another change: the next run overwrites it.
 - **Start from `origin/main`.** The daily run moves `main`. It is scheduled for 18:00 UTC, but GitHub often starts it hours later, sometimes after midnight. Fetch before you start and again before you push, and keep the graphs from `origin/main`.
 - **Never start a generation run to check a change.** A run commits to `main`. A merge that touches `profile-3d.yml` starts one by itself, so workflow changes get a pull request of their own.
