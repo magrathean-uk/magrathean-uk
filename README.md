@@ -19,29 +19,29 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Codexex"><img src="https://raw.githubusercontent.com/magrathean-uk/Codexex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Codexex</b></a><br>
-      Codex quota and reset times on Mac, iPhone and iPad
+      Codex quota on Mac, iPhone and iPad
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Nodex"><img src="https://raw.githubusercontent.com/magrathean-uk/Nodex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Nodex</b></a><br>
-      Linux server monitor over SSH, for iPhone and iPad
+      Monitor Linux over SSH on iPhone and iPad
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Termex"><img src="https://raw.githubusercontent.com/magrathean-uk/Termex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Termex</b></a><br>
-      SSH client with tmux and SFTP, for iPhone and iPad
+      SSH, tmux and SFTP on iPhone and iPad
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/Tescam"><img src="https://raw.githubusercontent.com/magrathean-uk/Tescam/main/.github/icon.png" width="64" height="64" alt=""><br><b>Tescam</b></a><br>
-      Play and export footage from built-in car cameras
+      Player for built-in car camera footage
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/magrathean-uk/trackex"><img src="https://raw.githubusercontent.com/magrathean-uk/trackex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Trackex</b></a><br>
-      Self-hosted location history for iPhone and Apple Watch
+      Self-hosted location history for iPhone
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://magrathean.uk/solutions/tesatlas/app/"><img src="assets/icons/teslatlas.png" width="64" height="64" alt=""><br><b>Tesatlas</b></a><br>
-      Car drive and charge history from your own recorder
+      Car drives and charges from your recorder
     </td>
   </tr>
   <tr>
@@ -52,15 +52,23 @@
   </tr>
 </table>
 
+On the App Store:
+[Codexex](https://apps.apple.com/app/id6762058457) ·
+[Nodex](https://apps.apple.com/app/id6759264620) ·
+[Termex](https://apps.apple.com/app/id6759266993) ·
+[Tescam](https://apps.apple.com/app/id6787877132) ·
+[Trackex](https://apps.apple.com/app/id6842465010) ·
+[Tesatlas](https://apps.apple.com/app/id6759248159)
+
 ## Self-hosted and browser
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="282">
       <a href="https://github.com/magrathean-uk/tesatlas-hub"><img src="https://raw.githubusercontent.com/magrathean-uk/tesatlas-hub/main/docs/assets/tesatlas-hub-icon.png" width="64" height="64" alt=""><br><b>Tesatlas Hub</b></a><br>
       Read-only copy of your car recorder's PostgreSQL history, built from source
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="282">
       <a href="https://github.com/magrathean-uk/foldnex"><img src="https://raw.githubusercontent.com/magrathean-uk/foldnex/main/.github/icon.png" width="64" height="64" alt=""><br><b>Foldnex</b></a><br>
       Chrome extension that tidies tabs into named groups
     </td>
@@ -78,11 +86,11 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="282">
       <a href="https://github.com/magrathean-uk/wishing-star"><img src="https://raw.githubusercontent.com/magrathean-uk/wishing-star/main/.github/icon.png" width="64" height="64" alt=""><br><b>Amelia and the Wishing Star</b></a><br>
       Cosy 3D quest game for the browser
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="282">
       <a href="https://github.com/magrathean-uk/qatar-pearl-astra6.3"><img src="https://raw.githubusercontent.com/magrathean-uk/qatar-pearl-astra6.3/main/.github/icon.png" width="64" height="64" alt=""><br><b>The Pearl, Qatar</b></a><br>
       Offline driving simulator for Apple silicon Macs
     </td>
