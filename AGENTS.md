@@ -1,7 +1,73 @@
-# Public project index
+# Magrathean UK profile
 
-The profile is a reader's route to the projects. Start with `README.md`. Check each changed name, availability claim, icon and destination against the product's public release. Avoid publishing internal project names or a link that depends on a signed-in session.
+This repository is the public profile of the `magrathean-uk` GitHub account. GitHub shows `README.md` at the top of the account page, so a commit on `main` is live at once. The page is the reader's route to the projects: a linked name and one plain line for each, with an icon in the grids. There is no application here, and nothing to build, install or run.
 
-Keep hand-edited assets separate from the generated contribution graph. The workflow is defined in `.github/workflows/profile-3d.yml`. If generated SVGs have advanced upstream, start from that revision and preserve them. Never trigger a generation run to check a copy change.
+## Layout
 
-Run `git diff --check`, preview the edited section and inspect icons at their displayed size. Check relative paths with exact case and test changed public links signed out when appropriate. Report preview and link validation separately. Keep publishing decisions and owner-controlled wording outside routine maintenance.
+| Path | What it is |
+| --- | --- |
+| `README.md` | The profile page, written by hand |
+| `.github/icon.png` | The mark in the page header |
+| `assets/icons/` | Product icons kept here. The page loads an icon from the product's own repository where there is one |
+| `profile-3d-contrib/` | Generated contribution graphs, shown at the end of the page |
+| `.github/workflows/profile-3d.yml` | Regenerates the graphs once a day and commits them to `main` |
+| `.github/*.md`, `.github/ISSUE_TEMPLATE/` | This repository's own community files, which replace the account-wide defaults |
+| `LICENSE` | The proprietary licence of this repository |
+| `.clean-development.json` | Development cache settings; it declares no build |
+
+## Checks
+
+There is no build, test suite, linter or preview server. Run these from the repository root in `bash` or `zsh`.
+
+Whitespace and conflict markers. The first command covers uncommitted edits to tracked files, so stage a new file before you run it. The second covers the branch:
+
+```sh
+git diff --check HEAD
+git fetch origin && git diff --check origin/main...HEAD
+```
+
+Relative paths, with exact case, because GitHub is case-sensitive and a Mac disk usually is not. No output means that every path exists:
+
+```sh
+for f in README.md AGENTS.md .github/*.md .github/ISSUE_TEMPLATE/*.md; do
+  grep -oE '(\]\(|(src|href)=")[^":)#]+(#[^")]*)?[")]' "$f" | sed -E 's/^(\]\(|[a-z]+=")//; s/(#.*)?[")]$//' |
+    while read -r p; do git ls-files --error-unmatch "$(dirname "$f")/$p" > /dev/null; done
+done
+```
+
+Links and remote images, signed out. Every line must start with `200 0`:
+
+```sh
+grep -ohE 'https:/[/][^]"<>`|),* ]+' README.md AGENTS.md .github/*.md | sort -u |
+  xargs -P 8 -I{} curl -sL -o /dev/null --max-time 20 -w '%{http_code} %{num_redirects} %{url_effective} {}\n' {}
+```
+
+A second number above 0 is a redirect. Replace the link with its target, or explain it: a redirect to a sign-in page also ends in 200.
+
+Then look at the page as GitHub renders it on the pushed branch, in light and dark and at phone width, with the icons at the size they are shown. Report the link check and the preview separately, because a page can look right while one of its links is dead.
+
+## What must stay true
+
+- **Only what is public.** Every name, availability claim, icon and link matches what a signed-out visitor finds. For availability the public release decides: the store page for an app, the releases page or package index for a tool. If a product's README or website says something else, follow the release and report the contradiction.
+- **Nothing internal.** No internal project name, private repository, unreleased product or link that needs a sign-in. The same goes for commit messages, because the history of a public repository keeps what was once pushed.
+- **One page standard.** The layout follows the account profile paragraph of [README-STANDARD.md](https://github.com/magrathean-uk/.github/blob/main/README-STANDARD.md), and the wording follows its Writing section. Every repository of the account uses that standard, so a different layout is agreed there first.
+- **Generated files stay generated.** Do not edit `profile-3d-contrib/` by hand or include it in another change: the next run overwrites it.
+- **Start from `origin/main`.** The daily run moves `main`. It is scheduled for 18:00 UTC, but GitHub often starts it hours later, sometimes after midnight. Fetch before you start and again before you push, and keep the graphs from `origin/main`.
+- **Never start a generation run to check a change.** A run commits to `main`. A merge that touches `profile-3d.yml` starts one by itself, so workflow changes get a pull request of their own.
+- **Search before you rename or remove a file in `assets/icons/`.** Other repositories can load these files by raw URL, and a missing one breaks there, not here. Search the whole account for `magrathean-uk/magrathean-uk/main/assets/icons/`.
+
+## What needs the owner's approval
+
+- Merging to `main`, because that publishes the page.
+- Adding or removing a project, or changing what the page says about availability.
+- The workflow file and its permissions, because the job can write to `main`.
+- `LICENSE`, `.github/SECURITY.md`, the legal links and the contact address.
+- Pins, the account name, the bio and the avatar. They are set on github.com, not in this repository.
+
+## Where decisions live
+
+The reason for a past change is in its commit message: `git log -- README.md`. New decisions go in an issue or a pull request. The page standard lives in the public `.github` repository.
+
+## Done
+
+The checks above pass, the rendered page has been looked at, and the diff holds nothing unrelated and no generated file. The pull request says what was checked and what was not.

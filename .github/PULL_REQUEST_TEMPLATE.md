@@ -1,3 +1,5 @@
+This is the maintainer's checklist. To suggest a correction from outside, please open an issue instead.
+
 ## Change
 
 Describe the profile or documentation correction and the public evidence supporting it.
