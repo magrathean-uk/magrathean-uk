@@ -16,16 +16,18 @@ jobs:
     runs-on: ubuntu-latest
     name: generate-github-profile-3d-contrib
     steps:
-      - uses: actions/checkout@v7
-      - uses: yoshi389111/github-profile-3d-contrib@latest
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A .
-          if git commit -m "chore: update 3d contribution graph"; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The action writes ten graphs. Keep only the two that README.md shows.
+          git add profile-3d-contrib/profile-season-animate.svg profile-3d-contrib/profile-night-green.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update 3d contribution graph"
             git push
           fi
