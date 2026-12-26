@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+# One run at a time, so that an older run cannot replace the graphs of a newer one.
+concurrency:
+  group: profile-3d
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,5 +34,7 @@ jobs:
           git switch --orphan graphs
           # The action writes ten graphs. Keep only the two that README.md shows.
           git add profile-3d-contrib/profile-season-animate.svg profile-3d-contrib/profile-night-green.svg
+          # LICENSE names the makers of the graphs and of the icons in them.
+          git checkout "$GITHUB_SHA" -- LICENSE
           git commit -m "Contribution graphs of the profile page"
           git push --force origin graphs
