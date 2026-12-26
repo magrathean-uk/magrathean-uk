@@ -9,8 +9,8 @@ This repository is the public profile of the `magrathean-uk` GitHub account. Git
 | `README.md` | The profile page, written by hand |
 | `.github/icon.png` | The mark in the page header |
 | `assets/icons/` | Product icons kept here. The page loads an icon from the product's own repository where there is one |
-| `profile-3d-contrib/` | Generated contribution graphs, shown at the end of the page |
-| `.github/workflows/profile-3d.yml` | Regenerates the graphs once a day and commits them to `main` |
+| Branch `graphs` | The two generated contribution graphs, shown at the end of the page. The branch holds nothing else |
+| `.github/workflows/profile-3d.yml` | Regenerates the graphs once a day and replaces the single commit on the branch `graphs` |
 | `.github/*.md`, `.github/ISSUE_TEMPLATE/` | This repository's own community files, which replace the account-wide defaults |
 | `LICENSE` | The proprietary licence of this repository |
 | `.clean-development.json` | Development cache settings; it declares no build |
@@ -56,17 +56,17 @@ Then look at the page as GitHub renders it on the pushed branch, in light and da
 - **Nothing internal.** No internal project name, private repository, unreleased product or link that needs a sign-in. The same goes for commit messages, because the history of a public repository keeps what was once pushed.
 - **One page standard.** The layout follows the account profile paragraph of [README-STANDARD.md](https://github.com/magrathean-uk/.github/blob/main/README-STANDARD.md), and the wording follows its Writing section. Every repository of the account uses that standard, so a different layout is agreed there first.
 - **Grids line up.** The cells of a three-column grid are `width="33%"`. A grid of two has `width="282"`, a third of the profile page on a desktop; on a phone the cells still shrink. Keep a description to about 40 characters, so that it takes at most five lines on a phone.
-- **Generated files stay generated.** Do not edit `profile-3d-contrib/` by hand or include it in another change: the next run overwrites it. The workflow keeps only the two graphs that `README.md` shows. To show another one, add it to the `git add` line there as well.
+- **Generated files stay generated.** Do not edit the files on the branch `graphs` by hand: the next run replaces them, and nothing on `main` depends on their history. The workflow keeps only the two graphs that `README.md` shows. To show another one, add it to the `git add` line there as well.
 - **Actions stay pinned.** The workflow names each action by its full commit, with the version as a comment. Nothing updates these by itself: compare the new version's changes, then change the commit and the comment together.
-- **Start from `origin/main`.** The daily run moves `main`. It is scheduled for 18:00 UTC, but GitHub often starts it hours later, sometimes after midnight. Fetch before you start and again before you push, and keep the graphs from `origin/main`.
-- **Never start a generation run to check a change.** A run commits to `main`. A merge that touches `profile-3d.yml` starts one by itself, so workflow changes get a pull request of their own.
+- **`main` moves only by hand.** The daily run writes to the branch `graphs` and never to `main`. It is scheduled for 18:00 UTC, but GitHub often starts it hours later.
+- **A run replaces the live graphs.** A merge that touches `profile-3d.yml` starts one by itself, so workflow changes get a pull request of their own.
 - **Search before you rename or remove a file in `assets/icons/`.** Other repositories can load these files by raw URL, and a missing one breaks there, not here. Search the whole account for `magrathean-uk/magrathean-uk/main/assets/icons/`.
 
 ## What needs the owner's approval
 
 - Merging to `main`, because that publishes the page.
 - Adding or removing a project, or changing what the page says about availability.
-- The workflow file and its permissions, because the job can write to `main`.
+- The workflow file and its permissions, because the job has write access to the repository.
 - `LICENSE`, `.github/SECURITY.md`, the legal links and the contact address.
 - Pins, the account name, the bio and the avatar. They are set on github.com, not in this repository.
 
