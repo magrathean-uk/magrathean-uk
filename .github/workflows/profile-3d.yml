@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+# One run at a time, so that an older run cannot replace the graphs of a newer one.
+concurrency:
+  group: profile-3d
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -21,13 +25,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Commit & Push
+      # The graphs live on a branch of their own, so that main only moves when somebody changes the page.
+      # The branch holds one commit, which every run replaces.
+      - name: Publish the graphs on the graphs branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan graphs
           # The action writes ten graphs. Keep only the two that README.md shows.
           git add profile-3d-contrib/profile-season-animate.svg profile-3d-contrib/profile-night-green.svg
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update 3d contribution graph"
-            git push
-          fi
+          # LICENSE names the makers of the graphs and of the icons in them.
+          git checkout "$GITHUB_SHA" -- LICENSE
+          git commit -m "Contribution graphs of the profile page"
+          git push --force origin graphs

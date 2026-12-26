@@ -100,10 +100,10 @@ On the App Store:
 <details>
 <summary>Contribution graph</summary>
 
-<a href="https://github.com/magrathean-uk/magrathean-uk/blob/main/profile-3d-contrib/profile-season-animate.svg">
+<a href="https://github.com/magrathean-uk/magrathean-uk/blob/graphs/profile-3d-contrib/profile-season-animate.svg">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/magrathean-uk/magrathean-uk/main/profile-3d-contrib/profile-night-green.svg">
-    <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D graph of the account's GitHub contributions over the past year">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/magrathean-uk/magrathean-uk/graphs/profile-3d-contrib/profile-night-green.svg">
+    <img src="https://raw.githubusercontent.com/magrathean-uk/magrathean-uk/graphs/profile-3d-contrib/profile-season-animate.svg" alt="3D graph of the account's GitHub contributions over the past year">
   </picture>
 </a>
 
