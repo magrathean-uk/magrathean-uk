@@ -9,7 +9,7 @@ This repository is the public profile of the `magrathean-uk` GitHub account. Git
 | `README.md` | The profile page, written by hand |
 | `.github/icon.png` | The mark in the page header |
 | `assets/icons/` | Product icons kept here. The page loads an icon from the product's own repository where there is one |
-| Branch `graphs` | The two generated contribution graphs, shown at the end of the page. The branch holds nothing else |
+| Branch `graphs` | The two generated contribution graphs, shown at the end of the page, and a copy of `LICENSE`, which names their makers. The branch holds nothing else |
 | `.github/workflows/profile-3d.yml` | Regenerates the graphs once a day and replaces the single commit on the branch `graphs` |
 | `.github/*.md`, `.github/ISSUE_TEMPLATE/` | This repository's own community files, which replace the account-wide defaults |
 | `LICENSE` | The proprietary licence of this repository |
@@ -42,7 +42,7 @@ done
 Links and remote images, signed out. Every line must start with `200 0`:
 
 ```sh
-grep -ohE 'https:/[/][^]"<>`|),* ]+' README.md AGENTS.md .github/*.md | sort -u |
+grep -ohE 'https:/[/][^]"<>`|),* ]+' README.md AGENTS.md .github/*.md .github/ISSUE_TEMPLATE/* | sort -u |
   xargs -P 8 -I{} curl -sL -o /dev/null --max-time 20 -w '%{http_code} %{num_redirects} %{url_effective} {}\n' {}
 ```
 
