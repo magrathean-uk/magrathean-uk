@@ -79,7 +79,6 @@ On the App Store:
 
 - [**Auditex**](https://github.com/magrathean-uk/auditex) - Python CLI and MCP server for read-only Microsoft 365 and Google Workspace audit evidence
 - [**Scopex**](https://github.com/magrathean-uk/scopex) - self-hosted command-line tool and server for signed grants that prove who authorised a security test, pre-release
-- [**Pentest Local**](https://github.com/magrathean-uk/pentesting) - experimental local AI-assisted web application assessment on Apple silicon, for sites you are authorised to test
 - [**Clean Development**](https://github.com/magrathean-uk/clean-development) - routes development caches and build output to configured storage on macOS
 
 ## Games
