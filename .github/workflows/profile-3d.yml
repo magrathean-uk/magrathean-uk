@@ -25,6 +25,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      # A broken file stops the job here, so the graphs already published stay in place.
+      - name: Check both graphs
+        run: |
+          python3 - profile-3d-contrib/profile-season-animate.svg profile-3d-contrib/profile-night-green.svg <<'EOF'
+          import sys
+          import xml.etree.ElementTree as ET
+          for path in sys.argv[1:]:
+              try:
+                  root = ET.parse(path).getroot().tag
+              except (OSError, ET.ParseError) as error:
+                  sys.exit(f"{path}: {error}")
+              if root != "{http://www.w3.org/2000/svg}svg":
+                  sys.exit(f"{path}: the root element is {root}, not svg")
+          EOF
       # The graphs live on a branch of their own, so that main only moves when somebody changes the page.
       # The branch holds one commit, which every run replaces.
       - name: Publish the graphs on the graphs branch
